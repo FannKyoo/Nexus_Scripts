@@ -1,0 +1,72 @@
+[
+    {
+        "id": "USR-6209",
+        "nama": "Puti Maria Zulaika",
+        "handphone": "+62 (800) 705-6003",
+        "email": "nurdiyantialmira@example.com",
+        "alamat": "Ambon"
+    },
+    {
+        "id": "USR-1586",
+        "nama": "Tgk. Hana Prasetya, S.Farm",
+        "handphone": "+62 (66) 478 1187",
+        "email": "ismailiswahyudi@example.com",
+        "alamat": "Solok"
+    },
+    {
+        "id": "USR-3957",
+        "nama": "Gading Purnawati",
+        "handphone": "+62-08-931-7319",
+        "email": "psiregar@example.org",
+        "alamat": "Tomohon"
+    },
+    {
+        "id": "USR-4311",
+        "nama": "Keisha Tamba",
+        "handphone": "(021) 116 4968",
+        "email": "pudjiastutikarya@example.com",
+        "alamat": "Purwokerto"
+    },
+    {
+        "id": "USR-8537",
+        "nama": "Tasdik Purwanti",
+        "handphone": "+62-65-253-1540",
+        "email": "mahesalailasari@example.net",
+        "alamat": "Salatiga"
+    },
+    {
+        "id": "USR-2649",
+        "nama": "Sadina Usamah",
+        "handphone": "+62 (034) 637-4642",
+        "email": "dsuwarno@example.org",
+        "alamat": "Bitung"
+    },
+    {
+        "id": "USR-4249",
+        "nama": "Wardi Kuswoyo",
+        "handphone": "+62 (244) 814 5137",
+        "email": "cmaheswara@example.net",
+        "alamat": "Samarinda"
+    },
+    {
+        "id": "USR-7169",
+        "nama": "Laras Purwanti, S.E.I",
+        "handphone": "+62-0559-732-3401",
+        "email": "gandewa58@example.org",
+        "alamat": "Pariaman"
+    },
+    {
+        "id": "USR-8211",
+        "nama": "Olga Sihombing",
+        "handphone": "+62 (387) 619 7550",
+        "email": "aryanijamal@example.org",
+        "alamat": "Jambi"
+    },
+    {
+        "id": "USR-3667",
+        "nama": "Oman Anggraini",
+        "handphone": "(0297) 689 1732",
+        "email": "latuponokayun@example.com",
+        "alamat": "Kota Administrasi Jakarta Timur"
+    }
+]

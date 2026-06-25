@@ -1,0 +1,1 @@
+1. download file nexus_script di github / clone repository ini, untuk cara clone ada di readme

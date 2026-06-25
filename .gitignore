@@ -1,0 +1,10 @@
+# Blokir Virtual Environment
+env/
+.venv/
+
+# Blokir file sistem dan cache
+__pycache__/
+.vscode/
+
+# Blokir file hasil output script biar gak menuhin GitHub
+*.mp3
